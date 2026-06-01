@@ -17,6 +17,6 @@ The project implements the **EduHPC-18 Peachy Assignment**. The goal is to optim
 ## Performance and Benchmarks
 The execution tests documented on the standard 20k cells dataset show substantial performance improvements and execution time reductions compared to the sequential baseline:
 
-* [cite_start]**Sequential Baseline (`SEQ`)**: 7.40 s
-* [cite_start]**Hybrid Version (`MPI + OpenMP`)**: 0.0455 s (Speedup of **162.6x**)
+* **Sequential Baseline (`SEQ`)**: 7.40 s
+* **Hybrid Version (`MPI + OpenMP`)**: 0.0455 s (Speedup of **162.6x**)
 * **Accelerated Version (`CUDA`)**: 0.0210 s (Speedup of **352.0x**)
