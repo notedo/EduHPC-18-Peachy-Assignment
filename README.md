@@ -9,7 +9,7 @@ The project implements the **EduHPC-18 Peachy Assignment**. The goal is to optim
 
 * 📄 **`handout.pdf`**: Contains the original EduHPC-18 Peachy Assignment prompt, outlining the rules and constraints of the simulation.
 * 📊 **`report.pdf`**: Detailed technical report. It documents the profiling process, architectural choices, and benchmark analysis (including weak and strong scalability, bandwidth saturation, and load balancing).
-* [cite_start]⏳ **`energy_storms_seq.c`** & **`energy_storms_core.c`**: The starting sequential implementation (baseline).
+* ⏳ **`energy_storms_seq.c`** & **`energy_storms_core.c`**: The starting sequential implementation (baseline).
 * 🖥️ **`energy_storms_mpi_omp.c`** & **`energy_storms_mpi_omp_core.c`**: Hybrid implementation for multi-node architectures. It uses **MPI** for distributed memory domain decomposition and **OpenMP** for thread-level parallelism within shared memory nodes.
 * 🚀 **`energy_storms_cuda.cpp`** & **`energy_storms_cuda_core.cu`**: Massively parallel implementation optimized for hardware accelerators using **CUDA**.
 * ⚙️ **`student.mk`**: Makefile containing the specific compilation flags required to correctly compile and link both the CUDA and MPI/OpenMP executables.
